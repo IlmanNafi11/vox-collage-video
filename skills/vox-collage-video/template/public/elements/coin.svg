@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="92" fill="#f2b705" stroke="#8a6408" stroke-width="7" stroke-dasharray="10 7"/>
+  <circle cx="100" cy="100" r="72" fill="none" stroke="#8a6408" stroke-width="4"/>
+  <text x="100" y="128" font-family="Georgia, serif" font-size="82" font-weight="bold" fill="#8a6408" text-anchor="middle">Rp</text>
+</svg>
